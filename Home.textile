@@ -1,0 +1,6 @@
+Welcome to the data2filename wiki!
+
+测试用文件(1KB):
+    https://yanshiqwq.github.io/files/1KB
+测试用文件(1MB):
+    https://yanshiqwq.github.io/files/1MB
